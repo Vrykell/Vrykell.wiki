@@ -1,0 +1,1 @@
+Vrykell · Apache-2.0 · [Repository](https://github.com/Vrykell/Vrykell) · [Discussions](https://github.com/Vrykell/Vrykell/discussions) · [Issues](https://github.com/Vrykell/Vrykell/issues) · [Releases](https://github.com/Vrykell/Vrykell/releases) · [Website](https://vrykell.com)
